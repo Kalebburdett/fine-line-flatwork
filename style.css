@@ -96,3 +96,6 @@ footer{background:#080808;color:#fff;padding:50px 0 20px}
 .service-item p{font-size:14px;line-height:1.45;margin:0;color:#d1d1d1}
 .services-bottom{margin-top:24px}
 @media(max-width:620px){.services-section{padding-top:58px;padding-bottom:58px}.service-list{grid-template-columns:1fr;column-gap:0;margin-top:24px}.service-item{padding:15px 0}.service-item h3{font-size:17px}.service-item p{font-size:13px}}
+
+/* White contact details in the quote section */
+.quote-box a[href^="tel:"]{color:#fff!important}
